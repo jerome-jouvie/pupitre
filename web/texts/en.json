@@ -1,0 +1,283 @@
+{
+  "lang": "en",
+  "root": "../",
+  "images": "../img/en/",
+  "screenshots": "en-dark",
+  "url": "https://jerome-jouvie.github.io/pupitre-releases/en/",
+  "other_page": "../index.html",
+  "other_language": "Français",
+  "other_lang": "fr",
+  "description": "Pupitre sorts your Guitar Pro, PDF and image scores and tabs, and shows them full screen to play from. For Linux, Windows and macOS.",
+  "page_title": "Pupitre, scores and tabs to play every day",
+  "nav_download": "Download",
+  "menu_label": "Page sections",
+  "menu": [
+    [
+      "partitions",
+      "Scores"
+    ],
+    [
+      "instruments",
+      "Instruments"
+    ],
+    [
+      "jouer",
+      "Play"
+    ],
+    [
+      "affichage",
+      "Display"
+    ],
+    [
+      "composer",
+      "Compose"
+    ],
+    [
+      "musique",
+      "Music"
+    ],
+    [
+      "fichiers",
+      "Your files"
+    ],
+    [
+      "telecharger",
+      "Download"
+    ]
+  ],
+  "support": "Support on Patreon",
+  "tagline": "Your scores and tabs within reach, to play every day",
+  "download_button": "Download Pupitre",
+  "systems": "Linux, Windows and macOS",
+  "version": "Version",
+  "placeholder": "Screenshot coming soon",
+  "zoom_close": "Close",
+  "hero_view": [
+    "25-pratique-tablature-lecture-intervalle",
+    "A Guitar Pro tab playing, on two pages"
+  ],
+  "scores_title": "All your scores in one library",
+  "scores_text": "Pupitre gathers the Guitar Pro, PDF and image files from your folders.",
+  "scores_views": [
+    [
+      "Library",
+      "01-partotheque",
+      "All your scores, sorted and filtered"
+    ],
+    [
+      "Search",
+      "05-recherche",
+      "Search across titles, artists, songs and riffs"
+    ],
+    [
+      "Score details",
+      "02-partotheque-details",
+      "The metadata, songs and audio tracks of a score"
+    ]
+  ],
+  "scores_points": [
+    [
+      "All your formats",
+      "Guitar Pro (.gp, .gpx, .gp5, .gp4, .gp3), PDF and images."
+    ],
+    [
+      "Sorted automatically",
+      "Pupitre finds the artist and title in the file name. Then browse by artist, genre, folder or favourites."
+    ],
+    [
+      "Quick search",
+      "Type a few letters, even with a typo. The score opens at the right page or bar."
+    ]
+  ],
+  "instruments_title": "Guitar, bass, drums, piano",
+  "instruments_text": "Show the track for your instrument, as tablature or standard notation.",
+  "instruments_views": [
+    [
+      "Guitar tab",
+      "23-pratique-tablature-deux-pages",
+      "A guitar tab, on two pages"
+    ],
+    [
+      "Bass tab",
+      "34-pratique-basse",
+      "A bass tab"
+    ],
+    [
+      "Drum score",
+      "32-pratique-batterie",
+      "A drum score, on a percussion staff"
+    ],
+    [
+      "Piano score",
+      "43-pratique-partition-piano",
+      "A Guitar Pro piano score"
+    ]
+  ],
+  "instruments_points": [
+    [
+      "Keep your hands on the instrument",
+      "Turn pages with a pedal, the keyboard or a click."
+    ],
+    [
+      "Mark your riffs",
+      "Mark a passage with two keystrokes and come back to it later."
+    ],
+    [
+      "Follow your progress",
+      "Pupitre times your sessions and keeps the history and statistics."
+    ]
+  ],
+  "rhythm_title": "Practise with a metronome or with the music",
+  "rhythm_text": "Play along with the metronome, the synthesizer or a recording.",
+  "rhythm_views": [
+    [
+      "Metronome",
+      "22-pratique-tablature",
+      "The metronome follows the current bar"
+    ],
+    [
+      "Synthesizer",
+      "42-pratique-synthetiseur",
+      "The score played by the synthesizer"
+    ],
+    [
+      "Audio and backing track",
+      "09-pratique-lecteur-audio",
+      "A recording slowed to 70%, with an A–B loop"
+    ],
+    [
+      "Loop",
+      "25-pratique-tablature-lecture-intervalle",
+      "Playback stays on the chosen bars"
+    ]
+  ],
+  "rhythm_points": [
+    [
+      "Set the speed",
+      "From 25% to 300% for a tab, from 25% to 150% for a recording. The pitch stays the same."
+    ],
+    [
+      "Play with accompaniment",
+      "Attach a full song or a backing track to a score."
+    ],
+    [
+      "Repeat a passage",
+      "Select a few bars and they play in a loop."
+    ]
+  ],
+  "modes_title": "Read tablature, notation or both",
+  "modes_text": "Show the note names while you learn to read, then hide them when you no longer need them.",
+  "modes_views": [
+    [
+      "Note names",
+      "41-pratique-nom-des-notes",
+      "The name of every note is shown"
+    ],
+    [
+      "Tablature",
+      "22-pratique-tablature",
+      "Frets and strings, with the rhythm"
+    ],
+    [
+      "Notation and tablature",
+      "24-pratique-tablature-partition",
+      "Both readings, one above the other"
+    ],
+    [
+      "Notation",
+      "40-pratique-partition-seule",
+      "The staff alone"
+    ]
+  ],
+  "compose_title": "Write your own scores",
+  "compose_text": "Create or edit your Guitar Pro files with Pupitre Plume: tracks, tuning, rhythm, bends, drums. A draft is kept automatically. Your files only change if you save.",
+  "compose_caption": "Editing a blues lick in Pupitre Plume",
+  "library_title": "All your music in one place",
+  "library_text": "The music library sorts your audio files by artist, album and genre, with their covers. Listen to an album or build a playlist.",
+  "library_views": [
+    [
+      "Music library",
+      "12-audiotheque",
+      "The music library, sorted by artist"
+    ],
+    [
+      "Album search",
+      "21-audiotheque-album-edition",
+      "Searching for an album edition on MusicBrainz"
+    ],
+    [
+      "Batch editing",
+      "20-audiotheque-metadonnees-lot",
+      "Editing the metadata of several tracks at once"
+    ]
+  ],
+  "metadata_title": "Find missing metadata and covers",
+  "metadata_text": "Is a title missing, or an album misnamed? Search MusicBrainz by track or by album. Choose the right edition: Pupitre matches its tracks to your files and suggests the title, artist, album and cover. Compare the current and suggested values, then keep the ones you want. Your files only change when you save, and you can undo.",
+  "files_title": "Your files stay on your computer",
+  "files_text": "Pupitre uses the folders you already have. There is nothing to import or upload.",
+  "files_points": [
+    [
+      "No account to create",
+      "Install Pupitre, choose your folder and play."
+    ],
+    [
+      "No telemetry",
+      "Pupitre sends no usage statistics."
+    ]
+  ],
+  "download_title": "Download Pupitre",
+  "download_text": "In English and French, with a light and a dark theme. Pupitre keeps itself up to date.",
+  "windows": "Windows",
+  "windows_arch": "x64 or ARM PC",
+  "windows_button": "Download the installer",
+  "macos": "macOS",
+  "macos_arch": "Intel and Apple Silicon",
+  "macos_button": "Download the .dmg",
+  "linux": "Linux",
+  "linux_arch": "x64",
+  "linux_button": "Download the AppImage",
+  "windows_files": [
+    [
+      "windows-x64-portable.zip",
+      "Portable version (.zip)"
+    ],
+    [
+      "windows-arm64.msi",
+      "Installer for ARM (.msi)"
+    ],
+    [
+      "windows-arm64-portable.zip",
+      "Portable version for ARM (.zip)"
+    ]
+  ],
+  "macos_files": [
+    [
+      "macos-universal.zip",
+      "Application only (.zip)"
+    ]
+  ],
+  "linux_files": [
+    [
+      "linux-x64.deb",
+      "Debian, Ubuntu (.deb)"
+    ],
+    [
+      "linux-x64.rpm",
+      "Fedora (.rpm)"
+    ],
+    [
+      "linux-x64.flatpak",
+      "Flatpak"
+    ],
+    [
+      "linux-x64.tar.gz",
+      "Archive (.tar.gz)"
+    ]
+  ],
+  "first_windows_title": "Windows shows a warning on first launch",
+  "first_windows_text": "Pupitre is not signed with a paid certificate, so SmartScreen warns you. Click “More info”, then “Run anyway”. <a href=\"https://www.patreon.com/jerome_jouvie/posts/pupitre-how-to-175537692\">See the illustrated guide</a>",
+  "first_macos_title": "macOS blocks the app on first launch",
+  "first_macos_text": "Pupitre is not notarised by Apple. Open System Settings, then Privacy &amp; Security, and choose “Open Anyway”. You can also run <code>xattr -dr com.apple.quarantine /Applications/Pupitre.app</code> once in a terminal. <a href=\"https://www.patreon.com/jerome_jouvie/posts/how-to-run-on-176178226\">See the illustrated guide</a>",
+  "all_versions": "All versions",
+  "footer": "Pupitre, by Jérôme Jouvie"
+}
