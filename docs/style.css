@@ -44,7 +44,7 @@ main :focus-visible{outline-color:var(--blue)}
 :root[data-theme=dark] .theme .sun{display:block}
 .top .theme:hover{background:#ffffff1f}
 .top nav{display:flex;align-items:center;gap:6px 26px;padding:16px 0;flex-wrap:wrap}
-.top nav a{text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
+.top nav a{text-decoration:none;min-height:44px;min-width:44px;justify-content:center;display:inline-flex;align-items:center}
 .top nav a:hover{text-decoration:underline}
 .top nav .home{gap:10px;font-weight:700;margin-right:auto}
 .top nav .home img{width:34px;border-radius:8px;outline:1px solid #ffffff66}
