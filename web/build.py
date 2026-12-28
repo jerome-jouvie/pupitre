@@ -4,7 +4,7 @@
 Run:  python3 web/build.py   (Python 3 only, nothing to install)
 Texts are in web/texts/*.json. The last text of each screenshot is its description for
 screen readers; it is not shown. Styles, script and fonts live in docs/ and are edited there.
-Screenshots are copied from screenshots/ to docs/img/. One that does not exist yet shows as a
+Screenshots are copied from screenshots/ (one folder per language and theme) to docs/img/. One that does not exist yet shows as a
 placeholder: add the file under the name this script prints, run it again, and it appears.
 """
 import hashlib
@@ -15,10 +15,10 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 DOCS = HERE.parent / "docs"
-R = "https://github.com/jerome-jouvie/pupitre-releases"
+R = "https://github.com/jerome-jouvie/pupitre"
 L = R + "/releases/latest"
 P = "https://www.patreon.com/c/jerome_jouvie"
-S = "https://jerome-jouvie.github.io/pupitre-releases/"
+S = "https://jerome-jouvie.github.io/pupitre/"
 # On a phone captures are cropped to a square: which part to keep (default: 38% 0)
 POS = {"05-recherche": "100% 0", "20-audiotheque-metadonnees-lot": "100% 0", "21-audiotheque-album-edition": "100% 0", "02-partotheque-details": "100% 0"}
 MISSING = set()
@@ -31,22 +31,25 @@ def asset(name):
 
 def page(t):
   q=lambda s:html.escape(s)
-  def shot(n,c,lazy=' loading="lazy"'):
-    """The screenshot, or a placeholder while the file is missing."""
-    src=HERE.parent/"screenshots"/t["screenshots"]/f"{n}.webp"
-    if not src.exists():
-      MISSING.add(str(src.relative_to(HERE.parent)))
-      return f'<div class="soon" role="img" aria-label="{q(c)}. {q(t["placeholder"])}">{q(t["placeholder"])}</div>'
-    dst=DOCS/"img"/t["lang"]/src.name
-    dst.parent.mkdir(parents=True,exist_ok=True); shutil.copyfile(src,dst)
-    s=t["images"]+src.name
-    return f'<a href="{s}"><img src="{s}" width="1400" height="875" alt="{q(c)}"{lazy}></a>'
-  def fig(n,c,p="60% 0",attr=""):
-    return f'<figure{attr} style="--p:{p}">{shot(n,c)}</figure>'
+  def shot(n,c):
+    """The screenshot in the light and the dark theme, or a placeholder while a file is missing."""
+    pictures=[]
+    for theme,folder in (("light",t["screenshots"]),("dark",t["screenshots_dark"])):
+      src=HERE.parent/"screenshots"/folder/f"{n}.webp"
+      if not src.exists():
+        MISSING.add(str(src.relative_to(HERE.parent)))
+        return f'<div class="soon" role="img" aria-label="{q(c)}. {q(t["placeholder"])}">{q(t["placeholder"])}</div>'
+      dst=DOCS/"img"/t["lang"]/theme/src.name
+      dst.parent.mkdir(parents=True,exist_ok=True); shutil.copyfile(src,dst)
+      pictures.append((theme,f'{t["images"]}{theme}/{src.name}'))
+    # Lazy pictures: the one the theme hides is never downloaded.
+    imgs="".join(f'<img class="{theme}" src="{s}" width="1400" height="875" alt="{q(c)}" loading="lazy">' for theme,s in pictures)
+    return f'<a href="{pictures[0][1]}">{imgs}</a>'
   def series(k,kind):
-    """All the screenshots of a section, one at a time: site.js makes them advance and loop."""
-    fs="".join(f'\n      <figure style="--p:{POS.get(n,"38% 0")}"><h3>{q(a)}</h3>{shot(n,c)}</figure>' for a,n,c in t[k])
-    return f'<div class="series {kind}" tabindex="0" role="group" aria-label="{q(t[k.replace("_views","_title")])}">{fs}\n    </div>'
+    """All the screenshots of a section, one at a time: site.js makes them advance and loop.
+    A fourth value of a view is the crop of that picture alone, instead of the section's."""
+    fs="".join(f'\n      <figure class="{(own or [kind])[0]}" style="--p:{POS.get(n,"38% 0")}"><h3>{q(a)}</h3>{shot(n,c)}</figure>' for a,n,c,*own in t[k])
+    return f'<div class="series" tabindex="0" role="group" aria-label="{q(t[k.replace("_views","_title")])}">{fs}\n    </div>'
   menu="\n  ".join(f'<a href="#{i}">{q(a)}</a>' for i,a in t["menu"])
   three=lambda k:'<div class="three">\n'+"\n".join(f"      <div><h3>{q(a)}</h3><p>{q(b)}</p></div>" for a,b in t[k])+"\n    </div>"
   def os(n,p,b,f,l): return f'<div><h3>{t[n]}</h3><p>{t[p]}</p><a class="btn" data-f="{f}" href="{L}">{q(t[b])}</a>\n        <ul>'+"".join(f'<li><a data-f="{k}" href="{L}">{q(x)}</a></li>' for k,x in t[l])+'</ul></div>'
@@ -66,7 +69,9 @@ def page(t):
 <meta property="og:url" content="{t['url']}">
 <meta property="og:image" content="{S}img/partage-{t['lang']}.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#3b5bdb">
+<meta name="theme-color" content="#3b5bdb" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1a1c21" media="(prefers-color-scheme: dark)">
+<script>try{{const c=localStorage.getItem('theme');if(c)document.documentElement.dataset.theme=c}}catch(e){{}}</script>
 <link rel="icon" href="{t['root']}icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="{t['root']}{asset("style.css")}">
 </head>
@@ -76,6 +81,7 @@ def page(t):
     <nav>
       <a class="home" href="#"><img src="{t['root']}icon.svg" alt="" width="34" height="34">Pupitre</a>
       <a class="sec" href="#telecharger">{t['nav_download']}</a>
+      <button class="theme" type="button" hidden data-light="{q(t['theme_light'])}" data-dark="{q(t['theme_dark'])}">{q(t['theme_dark'])}</button>
       <a href="{t['other_page']}" hreflang="{t['other_lang']}" lang="{t['other_lang']}">{t['other_language']}</a>
     </nav>
     <div class="title">
@@ -83,7 +89,7 @@ def page(t):
       <p>{q(t['tagline'])}</p>
       <div class="go"><a class="btn" href="#telecharger">{t['download_button']}</a><span>{t['systems']}</span></div>
     </div>
-    <div class="hero" style="--p:22% 0">{shot(*t['hero_view'],lazy="")}</div>
+    <div class="hero" style="--p:22% 0">{shot(*t['hero_view'])}</div>
   </div>
 </header>
 <nav class="menu" id="menu" aria-label="{q(t['menu_label'])}"><div class="wrap">
@@ -98,7 +104,6 @@ def page(t):
   <section id="instruments"><div class="wrap">
     <h2>{q(t['instruments_title'])}</h2><p class="lead">{q(t['instruments_text'])}</p>
     {series("instruments_views","score")}
-    {three("instruments_points")}
   </div></section>
   <section id="jouer"><div class="wrap">
     <h2>{q(t['rhythm_title'])}</h2><p class="lead">{q(t['rhythm_text'])}</p>
@@ -109,9 +114,14 @@ def page(t):
     <h2>{q(t['modes_title'])}</h2><p class="lead">{q(t['modes_text'])}</p>
     {series("modes_views","score")}
   </div></section>
-  <section id="composer"><div class="wrap side">
-    <div><h2>{q(t['compose_title'])}</h2><p class="lead">{q(t['compose_text'])}</p></div>
-    {fig("31-composer-swing-blues",t['compose_caption'],"42% 0")}
+  <section id="progres"><div class="wrap">
+    <h2>{q(t['progress_title'])}</h2><p class="lead">{q(t['progress_text'])}</p>
+    {series("progress_views","full")}
+    {three("instruments_points")}
+  </div></section>
+  <section id="composer"><div class="wrap">
+    <h2>{q(t['compose_title'])}</h2><p class="lead">{q(t['compose_text'])}</p>
+    {series("compose_views","full")}
   </div></section>
   <section id="musique"><div class="wrap">
     <h2>{q(t['library_title'])}</h2><p class="lead">{q(t['library_text'])}</p>

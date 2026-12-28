@@ -22,13 +22,28 @@
   addEventListener('resize', ask);
   mark();
 
+  // ---- Theme: follows the system until the button is used; the choice is then kept. ----
+  const root = document.documentElement, toggle = document.querySelector('.theme');
+  const system = matchMedia('(prefers-color-scheme: dark)');
+  const dark = () => (root.dataset.theme ? root.dataset.theme === 'dark' : system.matches);
+  const label = () => { toggle.textContent = dark() ? toggle.dataset.light : toggle.dataset.dark; };
+  toggle.addEventListener('click', () => {
+    root.dataset.theme = dark() ? 'light' : 'dark';
+    try { localStorage.setItem('theme', root.dataset.theme); } catch {}
+    label();
+  });
+  system.addEventListener('change', label);
+  toggle.hidden = false;
+  label();
+
   // ---- Enlarged screenshot: opens over the page. Click, Esc or the button closes it. ----
   const zoom = document.querySelector('#zoom'), pan = zoom.querySelector('.pan'), big = zoom.querySelector('img');
   document.querySelectorAll('figure a, .hero a').forEach((a) => a.addEventListener('click', (e) => {
     if (e.ctrlKey || e.metaKey || e.shiftKey) return; // still opens a new tab on request
     e.preventDefault();
-    big.src = a.href;
-    big.alt = a.querySelector('img').alt;
+    const shown = [...a.querySelectorAll('img')].find((i) => getComputedStyle(i).display !== 'none');
+    big.src = shown.src;
+    big.alt = shown.alt;
     zoom.showModal();
     // Wider than the screen on a phone: start on the score, past the app's side menu.
     big.decode().catch(() => {}).then(() => { pan.scrollLeft = big.offsetWidth * 0.14; });
@@ -90,7 +105,7 @@
 
   // ---- Downloads: links go straight to the files of the latest release.
   // If GitHub does not answer, they keep opening the release page. ----
-  fetch('https://api.github.com/repos/jerome-jouvie/pupitre-releases/releases/latest')
+  fetch('https://api.github.com/repos/jerome-jouvie/pupitre/releases/latest')
     .then((r) => (r.ok ? r.json() : Promise.reject()))
     .then((rel) => {
       document.querySelectorAll('[data-f]').forEach((a) => {

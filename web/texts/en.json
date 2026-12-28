@@ -2,8 +2,8 @@
   "lang": "en",
   "root": "../",
   "images": "../img/en/",
-  "screenshots": "en-dark",
-  "url": "https://jerome-jouvie.github.io/pupitre-releases/en/",
+  "screenshots": "en-light",
+  "url": "https://jerome-jouvie.github.io/pupitre/en/",
   "other_page": "../index.html",
   "other_language": "Français",
   "other_lang": "fr",
@@ -27,6 +27,10 @@
     [
       "affichage",
       "Display"
+    ],
+    [
+      "progres",
+      "Progress"
     ],
     [
       "composer",
@@ -53,7 +57,7 @@
   "placeholder": "Screenshot coming soon",
   "zoom_close": "Close",
   "hero_view": [
-    "25-pratique-tablature-lecture-intervalle",
+    "23-pratique-tablature-deux-pages",
     "A Guitar Pro tab playing, on two pages"
   ],
   "scores_title": "All your scores in one library",
@@ -65,6 +69,16 @@
       "All your scores, sorted and filtered"
     ],
     [
+      "Thumbnails",
+      "04-partotheque-grille",
+      "The library as thumbnails"
+    ],
+    [
+      "By artist",
+      "03-partotheque-parcours-artistes",
+      "Browsing by artists and albums"
+    ],
+    [
       "Search",
       "05-recherche",
       "Search across titles, artists, songs and riffs"
@@ -73,6 +87,16 @@
       "Score details",
       "02-partotheque-details",
       "The metadata, songs and audio tracks of a score"
+    ],
+    [
+      "Tidying up",
+      "16-rangement",
+      "Tidying the files, with preview and undo"
+    ],
+    [
+      "PDF from pictures",
+      "17-composition",
+      "Composing a PDF score from pictures"
     ]
   ],
   "scores_points": [
@@ -90,11 +114,11 @@
     ]
   ],
   "instruments_title": "Guitar, bass, drums, piano",
-  "instruments_text": "Show the track for your instrument, as tablature or standard notation.",
+  "instruments_text": "Show the track for your instrument, as tablature or standard notation. Piano scores in PDF or as pictures show the same way.",
   "instruments_views": [
     [
       "Guitar tab",
-      "23-pratique-tablature-deux-pages",
+      "22-pratique-tablature",
       "A guitar tab, on two pages"
     ],
     [
@@ -108,9 +132,10 @@
       "A drum score, on a percussion staff"
     ],
     [
-      "Piano score",
-      "43-pratique-partition-piano",
-      "A Guitar Pro piano score"
+      "Piano score (PDF)",
+      "06-pratique",
+      "A piano score in PDF",
+      "full"
     ]
   ],
   "instruments_points": [
@@ -132,13 +157,14 @@
   "rhythm_views": [
     [
       "Metronome",
-      "22-pratique-tablature",
+      "35-pratique-metronome",
       "The metronome follows the current bar"
     ],
     [
       "Synthesizer",
-      "42-pratique-synthetiseur",
-      "The score played by the synthesizer"
+      "27-pratique-mixeur",
+      "The tab played by the synthesizer, with the mixer",
+      "whole"
     ],
     [
       "Audio and backing track",
@@ -166,12 +192,13 @@
     ]
   ],
   "modes_title": "Read tablature, notation or both",
-  "modes_text": "Show the note names while you learn to read, then hide them when you no longer need them.",
+  "modes_text": "In the editor, write the name of every note on the staff while you learn to read, then hide the names when you no longer need them.",
   "modes_views": [
     [
       "Note names",
-      "41-pratique-nom-des-notes",
-      "The name of every note is shown"
+      "41-composer-nom-des-notes",
+      "The name of every note is written on the staff",
+      "full"
     ],
     [
       "Tablature",
@@ -191,7 +218,6 @@
   ],
   "compose_title": "Write your own scores",
   "compose_text": "Create or edit your Guitar Pro files with Pupitre Plume: tracks, tuning, rhythm, bends, drums. A draft is kept automatically. Your files only change if you save.",
-  "compose_caption": "Editing a blues lick in Pupitre Plume",
   "library_title": "All your music in one place",
   "library_text": "The music library sorts your audio files by artist, album and genre, with their covers. Listen to an album or build a playlist.",
   "library_views": [
@@ -199,6 +225,16 @@
       "Music library",
       "12-audiotheque",
       "The music library, sorted by artist"
+    ],
+    [
+      "Covers",
+      "14-audiotheque-pochettes",
+      "The cover enlarged on hover"
+    ],
+    [
+      "Playlist",
+      "15-audiotheque-lecture",
+      "The play queue and the player"
     ],
     [
       "Album search",
@@ -279,5 +315,54 @@
   "first_macos_title": "macOS blocks the app on first launch",
   "first_macos_text": "Pupitre is not notarised by Apple. Open System Settings, then Privacy &amp; Security, and choose “Open Anyway”. You can also run <code>xattr -dr com.apple.quarantine /Applications/Pupitre.app</code> once in a terminal. <a href=\"https://www.patreon.com/jerome_jouvie/posts/how-to-run-on-176178226\">See the illustrated guide</a>",
   "all_versions": "All versions",
-  "footer": "Pupitre, by Jérôme Jouvie"
+  "footer": "Pupitre, by Jérôme Jouvie",
+  "screenshots_dark": "en-dark",
+  "theme_light": "Light theme",
+  "theme_dark": "Dark theme",
+  "progress_title": "Mark your riffs, follow your progress",
+  "progress_text": "Set songs and riffs on your scores, find your favourites again and see what you practised.",
+  "progress_views": [
+    [
+      "Annotations",
+      "07-pratique-annotations",
+      "Songs and riffs set on the score"
+    ],
+    [
+      "New riff",
+      "26-pratique-riff-creation",
+      "A riff created on the selected bars"
+    ],
+    [
+      "Favourites",
+      "10-favoris",
+      "The favourites"
+    ],
+    [
+      "History",
+      "11-historique",
+      "Practice time day by day"
+    ]
+  ],
+  "compose_views": [
+    [
+      "Editor",
+      "31-composer-swing-blues",
+      "Editing a blues lick in Pupitre Plume"
+    ],
+    [
+      "Bends",
+      "29-composer-edition-bend",
+      "The curve of a bend"
+    ],
+    [
+      "Drums",
+      "33-composer-batterie",
+      "Editing a drum track"
+    ],
+    [
+      "Drafts",
+      "30-composer-brouillons",
+      "The drafts in progress"
+    ]
+  ]
 }

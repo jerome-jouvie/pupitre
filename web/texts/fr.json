@@ -3,7 +3,7 @@
   "root": "",
   "images": "img/fr/",
   "screenshots": "fr-clair",
-  "url": "https://jerome-jouvie.github.io/pupitre-releases/",
+  "url": "https://jerome-jouvie.github.io/pupitre/",
   "other_page": "en/index.html",
   "other_language": "English",
   "other_lang": "en",
@@ -27,6 +27,10 @@
     [
       "affichage",
       "Affichage"
+    ],
+    [
+      "progres",
+      "Progrès"
     ],
     [
       "composer",
@@ -53,7 +57,7 @@
   "placeholder": "Capture à venir",
   "zoom_close": "Fermer",
   "hero_view": [
-    "25-pratique-tablature-lecture-intervalle",
+    "23-pratique-tablature-deux-pages",
     "Une tablature Guitar Pro en lecture, sur deux pages"
   ],
   "scores_title": "Toutes vos partitions au même endroit",
@@ -65,6 +69,16 @@
       "Toutes les partitions, triées et filtrées"
     ],
     [
+      "Vignettes",
+      "04-partotheque-grille",
+      "La partothèque en vignettes"
+    ],
+    [
+      "Par artiste",
+      "03-partotheque-parcours-artistes",
+      "Parcours par artistes et albums"
+    ],
+    [
       "Recherche",
       "05-recherche",
       "Recherche dans les titres, artistes, morceaux et riffs"
@@ -73,6 +87,16 @@
       "Fiche d'une partition",
       "02-partotheque-details",
       "Métadonnées, morceaux et pistes audio d'une partition"
+    ],
+    [
+      "Rangement",
+      "16-rangement",
+      "Ranger les fichiers, avec aperçu et annulation"
+    ],
+    [
+      "PDF depuis des images",
+      "17-composition",
+      "Composer une partition PDF à partir d'images"
     ]
   ],
   "scores_points": [
@@ -90,11 +114,11 @@
     ]
   ],
   "instruments_title": "Guitare, basse, batterie, piano",
-  "instruments_text": "Affichez la piste de votre instrument, en tablature ou en partition.",
+  "instruments_text": "Affichez la piste de votre instrument, en tablature ou en partition. Les partitions de piano en PDF ou en image s'affichent de la même façon.",
   "instruments_views": [
     [
       "Tablature guitare",
-      "23-pratique-tablature-deux-pages",
+      "22-pratique-tablature",
       "Une tablature de guitare, sur deux pages"
     ],
     [
@@ -108,9 +132,10 @@
       "Une partition de batterie, sur une portée de percussion"
     ],
     [
-      "Partition piano",
-      "43-pratique-partition-piano",
-      "Une partition de piano Guitar Pro"
+      "Partition piano (PDF)",
+      "06-pratique",
+      "Une partition de piano au format PDF",
+      "full"
     ]
   ],
   "instruments_points": [
@@ -132,13 +157,14 @@
   "rhythm_views": [
     [
       "Métronome",
-      "22-pratique-tablature",
+      "35-pratique-metronome",
       "Le métronome suit la mesure en cours"
     ],
     [
       "Synthétiseur",
-      "42-pratique-synthetiseur",
-      "La partition jouée par le synthétiseur"
+      "27-pratique-mixeur",
+      "La tablature jouée par le synthétiseur, avec le mixeur",
+      "whole"
     ],
     [
       "Piste audio et backing track",
@@ -166,12 +192,13 @@
     ]
   ],
   "modes_title": "Lisez la tablature, la partition ou les deux",
-  "modes_text": "Affichez le nom des notes pour apprendre à lire, puis masquez-le quand vous n'en avez plus besoin.",
+  "modes_text": "Dans l'éditeur, écrivez le nom de chaque note sur la portée pour apprendre à lire, puis masquez-le quand vous n'en avez plus besoin.",
   "modes_views": [
     [
       "Nom des notes",
-      "41-pratique-nom-des-notes",
-      "Le nom de chaque note est affiché"
+      "41-composer-nom-des-notes",
+      "Le nom de chaque note est écrit sur la portée",
+      "full"
     ],
     [
       "Tablature",
@@ -191,7 +218,6 @@
   ],
   "compose_title": "Écrivez vos partitions",
   "compose_text": "Créez ou modifiez vos fichiers Guitar Pro avec Pupitre Plume : pistes, accordage, rythme, bends, batterie. Un brouillon est gardé automatiquement. Vos fichiers ne changent que si vous enregistrez.",
-  "compose_caption": "Édition d'un plan de blues dans Pupitre Plume",
   "library_title": "Toute votre musique en un seul endroit",
   "library_text": "L'audiothèque classe vos fichiers audio par artiste, album et genre, avec leurs pochettes. Écoutez un album ou composez une liste de lecture.",
   "library_views": [
@@ -199,6 +225,16 @@
       "Audiothèque",
       "12-audiotheque",
       "L'audiothèque, triée par artiste"
+    ],
+    [
+      "Pochettes",
+      "14-audiotheque-pochettes",
+      "La pochette agrandie au survol"
+    ],
+    [
+      "Liste de lecture",
+      "15-audiotheque-lecture",
+      "La liste de lecture et le lecteur"
     ],
     [
       "Recherche d'un album",
@@ -279,5 +315,54 @@
   "first_macos_title": "macOS bloque l'application au premier lancement",
   "first_macos_text": "Pupitre n'est pas notarisé par Apple. Ouvrez Réglages Système, puis Confidentialité et sécurité, et choisissez « Ouvrir quand même ». Vous pouvez aussi lancer une fois <code>xattr -dr com.apple.quarantine /Applications/Pupitre.app</code> dans un terminal. <a href=\"https://www.patreon.com/jerome_jouvie/posts/how-to-run-on-176178226\">Voir le guide illustré</a>",
   "all_versions": "Toutes les versions",
-  "footer": "Pupitre, par Jérôme Jouvie"
+  "footer": "Pupitre, par Jérôme Jouvie",
+  "screenshots_dark": "fr-sombre",
+  "theme_light": "Thème clair",
+  "theme_dark": "Thème sombre",
+  "progress_title": "Repérez vos riffs, suivez vos progrès",
+  "progress_text": "Posez des morceaux et des riffs sur vos partitions, retrouvez vos favoris et voyez ce que vous avez travaillé.",
+  "progress_views": [
+    [
+      "Annotations",
+      "07-pratique-annotations",
+      "Morceaux et riffs posés sur la partition"
+    ],
+    [
+      "Nouveau riff",
+      "26-pratique-riff-creation",
+      "Un riff créé sur les mesures choisies"
+    ],
+    [
+      "Favoris",
+      "10-favoris",
+      "Les favoris"
+    ],
+    [
+      "Historique",
+      "11-historique",
+      "Le temps de pratique jour par jour"
+    ]
+  ],
+  "compose_views": [
+    [
+      "Éditeur",
+      "31-composer-swing-blues",
+      "Édition d'un plan de blues dans Pupitre Plume"
+    ],
+    [
+      "Bends",
+      "29-composer-edition-bend",
+      "La courbe d'un bend"
+    ],
+    [
+      "Batterie",
+      "33-composer-batterie",
+      "Édition d'une piste de batterie"
+    ],
+    [
+      "Brouillons",
+      "30-composer-brouillons",
+      "Les brouillons en cours"
+    ]
+  ]
 }
