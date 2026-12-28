@@ -35,7 +35,13 @@ main :focus-visible{outline-color:var(--blue)}
 .top a{color:#fff}
 .top .btn{background:#fff;color:#1c2f86}
 .top .btn:hover{background:var(--loop)}
-.top .theme{min-height:44px;padding:0 14px;border:1px solid #ffffff66;border-radius:6px;background:none;color:#fff;font:inherit;cursor:pointer}
+.top .theme{display:inline-grid;place-items:center;width:44px;height:44px;padding:0;border:1px solid #ffffff66;border-radius:6px;background:none;color:#fff;cursor:pointer}
+.top .theme[hidden]{display:none}
+.theme svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.theme .sun{display:none}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .theme .moon{display:none}:root:not([data-theme=light]) .theme .sun{display:block}}
+:root[data-theme=dark] .theme .moon{display:none}
+:root[data-theme=dark] .theme .sun{display:block}
 .top .theme:hover{background:#ffffff1f}
 .top nav{display:flex;align-items:center;gap:6px 26px;padding:16px 0;flex-wrap:wrap}
 .top nav a{text-decoration:none;min-height:44px;display:inline-flex;align-items:center}

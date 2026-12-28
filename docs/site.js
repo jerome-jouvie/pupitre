@@ -26,7 +26,8 @@
   const root = document.documentElement, toggle = document.querySelector('.theme');
   const system = matchMedia('(prefers-color-scheme: dark)');
   const dark = () => (root.dataset.theme ? root.dataset.theme === 'dark' : system.matches);
-  const label = () => { toggle.textContent = dark() ? toggle.dataset.light : toggle.dataset.dark; };
+  const label = () => { toggle.title = dark() ? toggle.dataset.light : toggle.dataset.dark;
+    toggle.setAttribute('aria-label', toggle.title); };
   toggle.addEventListener('click', () => {
     root.dataset.theme = dark() ? 'light' : 'dark';
     try { localStorage.setItem('theme', root.dataset.theme); } catch {}

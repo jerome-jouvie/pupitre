@@ -136,6 +136,11 @@
       "06-pratique",
       "Une partition de piano au format PDF",
       "full"
+    ],
+    [
+      "Mode Partition",
+      "40-pratique-partition-seule",
+      "Une tablature Guitar Pro affichée en partition"
     ]
   ],
   "instruments_points": [
