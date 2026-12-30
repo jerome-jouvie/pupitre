@@ -1,0 +1,442 @@
+{
+  "lang": "fr",
+  "root": "",
+  "images": "img/fr/",
+  "screenshots": "fr-clair",
+  "url": "https://jerome-jouvie.github.io/pupitre/",
+  "other_page": "en/index.html",
+  "other_language": "English",
+  "other_lang": "en",
+  "description": "Pupitre classe vos partitions et tablatures Guitar Pro, PDF et images, et les affiche en plein écran pour jouer. Pour Linux, Windows et macOS.",
+  "page_title": "Pupitre, partitions et tablatures pour jouer chaque jour",
+  "nav_download": "Télécharger",
+  "menu_label": "Sections de la page",
+  "menu": [
+    [
+      "partitions",
+      "Partitions"
+    ],
+    [
+      "instruments",
+      "Instruments"
+    ],
+    [
+      "jouer",
+      "Jouer"
+    ],
+    [
+      "son",
+      "Son"
+    ],
+    [
+      "affichage",
+      "Affichage"
+    ],
+    [
+      "progres",
+      "Progrès"
+    ],
+    [
+      "composer",
+      "Composer"
+    ],
+    [
+      "musique",
+      "Musique"
+    ],
+    [
+      "fichiers",
+      "Vos fichiers"
+    ],
+    [
+      "telecharger",
+      "Télécharger"
+    ]
+  ],
+  "support": "Soutenir sur Patreon",
+  "tagline": "Vos partitions et tablatures à portée de main, pour jouer chaque jour",
+  "download_button": "Télécharger Pupitre",
+  "systems": "Linux, Windows et macOS",
+  "version": "Version",
+  "placeholder": "Capture à venir",
+  "zoom_close": "Fermer",
+  "hero_view": [
+    "23-pratique-tablature-deux-pages",
+    "Une tablature Guitar Pro en lecture, sur deux pages"
+  ],
+  "scores_title": "Toutes vos partitions au même endroit",
+  "scores_text": "La partothèque rassemble les fichiers Guitar Pro, PDF et images de vos dossiers.",
+  "scores_views": [
+    [
+      "Bibliothèque",
+      "01-partotheque",
+      "Toutes les partitions, triées et filtrées"
+    ],
+    [
+      "Vignettes",
+      "04-partotheque-grille",
+      "La partothèque en vignettes"
+    ],
+    [
+      "Par artiste",
+      "03-partotheque-parcours-artistes",
+      "Parcours par artistes et albums"
+    ],
+    [
+      "Recherche",
+      "05-recherche",
+      "Recherche dans les titres, artistes, morceaux et riffs"
+    ],
+    [
+      "Fiche d'une partition",
+      "02-partotheque-details",
+      "Métadonnées, morceaux et pistes audio d'une partition"
+    ],
+    [
+      "Rangement",
+      "16-rangement",
+      "Ranger les fichiers, avec aperçu et annulation"
+    ],
+    [
+      "PDF depuis des images",
+      "17-composition",
+      "Composer une partition PDF à partir d'images"
+    ]
+  ],
+  "scores_points": [
+    [
+      "Tous vos formats",
+      "Guitar Pro (.gp, .gpx, .gp5, .gp4, .gp3), PDF et images."
+    ],
+    [
+      "Un classement automatique",
+      "Pupitre retrouve l'artiste et le titre dans le nom du fichier. Triez ensuite par artiste, genre, dossier ou favoris."
+    ],
+    [
+      "Une recherche rapide",
+      "Tapez quelques lettres, même avec une faute de frappe. La partition s'ouvre à la bonne page ou à la bonne mesure."
+    ]
+  ],
+  "instruments_title": "Guitare, basse, batterie, piano",
+  "instruments_text": "Affichez la piste de votre instrument, en tablature ou en partition. Les partitions de piano en PDF ou en image s'affichent de la même façon.",
+  "instruments_views": [
+    [
+      "Tablature guitare",
+      "22-pratique-tablature",
+      "Une tablature de guitare, sur deux pages"
+    ],
+    [
+      "Tablature basse",
+      "34-pratique-basse",
+      "Une tablature de basse"
+    ],
+    [
+      "Partition batterie",
+      "32-pratique-batterie",
+      "Une partition de batterie, sur une portée de percussion"
+    ],
+    [
+      "Partition piano (PDF)",
+      "06-pratique",
+      "Une partition de piano au format PDF",
+      "full"
+    ],
+    [
+      "Mode Partition",
+      "40-pratique-partition-seule",
+      "Une tablature Guitar Pro affichée en partition"
+    ]
+  ],
+  "instruments_points": [
+    [
+      "Gardez les mains sur l'instrument",
+      "Tournez les pages à la pédale, au clavier ou d'un clic."
+    ],
+    [
+      "Repérez vos riffs",
+      "Marquez un passage en deux touches pour y revenir plus tard."
+    ],
+    [
+      "Suivez vos progrès",
+      "Pupitre chronomètre vos sessions et garde l'historique et les statistiques."
+    ]
+  ],
+  "rhythm_title": "Travaillez au métronome ou sur la musique",
+  "rhythm_text": "Jouez avec le métronome, avec le synthétiseur ou par-dessus un enregistrement.",
+  "rhythm_views": [
+    [
+      "Métronome",
+      "35-pratique-metronome",
+      "Le métronome suit la mesure en cours"
+    ],
+    [
+      "Synthétiseur",
+      "27-pratique-mixeur",
+      "La tablature jouée par le synthétiseur, avec le mixeur",
+      "whole"
+    ],
+    [
+      "Piste audio et backing track",
+      "09-pratique-lecteur-audio",
+      "Un enregistrement ralenti à 70 %, avec une boucle A–B"
+    ],
+    [
+      "Boucle",
+      "25-pratique-tablature-lecture-intervalle",
+      "La lecture reste sur les mesures choisies"
+    ]
+  ],
+  "rhythm_points": [
+    [
+      "Réglez la vitesse",
+      "De 25 % à 300 % pour une tablature, de 25 % à 150 % pour un enregistrement. La hauteur des notes ne change pas."
+    ],
+    [
+      "Jouez accompagné",
+      "Associez un morceau complet ou un backing track à une partition."
+    ],
+    [
+      "Écoutez l'enregistrement du fichier",
+      "Certains fichiers Guitar Pro contiennent leur piste audio. Pupitre la joue, et le curseur suit la musique, reprises et changements de tempo compris."
+    ],
+    [
+      "Répétez un passage",
+      "Sélectionnez quelques mesures, elles tournent en boucle."
+    ]
+  ],
+  "modes_title": "Lisez la tablature, la partition ou les deux",
+  "modes_text": "Dans l'éditeur, écrivez le nom de chaque note sur la portée pour apprendre à lire, puis masquez-le quand vous n'en avez plus besoin.",
+  "modes_views": [
+    [
+      "Nom des notes",
+      "41-composer-nom-des-notes",
+      "Le nom de chaque note est écrit sur la portée",
+      "full"
+    ],
+    [
+      "Tablature",
+      "22-pratique-tablature",
+      "Les cases et les cordes, avec le rythme"
+    ],
+    [
+      "Partition et tablature",
+      "24-pratique-tablature-partition",
+      "Les deux lectures, l'une au-dessus de l'autre"
+    ],
+    [
+      "Partition",
+      "40-pratique-partition-seule",
+      "La portée seule"
+    ]
+  ],
+  "compose_title": "Écrivez vos partitions",
+  "compose_text": "Créez ou modifiez vos fichiers Guitar Pro avec Pupitre Plume : pistes, accordage, rythme, bends, batterie. Un brouillon est gardé automatiquement. Vos fichiers ne changent que si vous enregistrez.",
+  "library_title": "Toute votre musique en un seul endroit",
+  "library_text": "L'audiothèque classe vos fichiers audio par artiste, album et genre, avec leurs pochettes. Écoutez un album ou composez une liste de lecture.",
+  "library_views": [
+    [
+      "Audiothèque",
+      "12-audiotheque",
+      "L'audiothèque, triée par artiste"
+    ],
+    [
+      "Pochettes",
+      "14-audiotheque-pochettes",
+      "La pochette agrandie au survol"
+    ],
+    [
+      "Liste de lecture",
+      "15-audiotheque-lecture",
+      "La liste de lecture et le lecteur"
+    ],
+    [
+      "Recherche d'un album",
+      "21-audiotheque-album-edition",
+      "Recherche d'une édition d'album sur MusicBrainz"
+    ],
+    [
+      "Modification en lot",
+      "20-audiotheque-metadonnees-lot",
+      "Modification des métadonnées de plusieurs morceaux à la fois"
+    ]
+  ],
+  "metadata_title": "Retrouvez les métadonnées et les pochettes",
+  "metadata_text": "Un titre manque, un album est mal nommé ? Lancez une recherche sur MusicBrainz, par morceau ou par album. Choisissez la bonne édition : Pupitre associe ses pistes à vos fichiers et propose le titre, l'artiste, l'album et la pochette. Vous comparez les valeurs actuelles et proposées, puis vous gardez celles que vous voulez. Vos fichiers ne changent que lorsque vous enregistrez, et vous pouvez annuler.",
+  "files_title": "Vos fichiers restent sur votre ordinateur",
+  "files_text": "Pupitre utilise les dossiers que vous avez déjà. Rien n'est à importer ni à mettre en ligne.",
+  "files_points": [
+    [
+      "Aucun compte à créer",
+      "Installez Pupitre, choisissez votre dossier et jouez."
+    ],
+    [
+      "Aucune télémétrie",
+      "Pupitre n'envoie aucune statistique d'utilisation."
+    ]
+  ],
+  "download_title": "Télécharger Pupitre",
+  "download_text": "En français et en anglais, avec un thème clair et un thème sombre. Pupitre se met à jour tout seul.",
+  "windows": "Windows",
+  "windows_arch": "PC x64 ou ARM",
+  "windows_button": "Télécharger l'installeur",
+  "macos": "macOS",
+  "macos_arch": "Intel et Apple Silicon",
+  "macos_button": "Télécharger le .dmg",
+  "linux": "Linux",
+  "linux_arch": "x64",
+  "linux_button": "Télécharger l'AppImage",
+  "windows_files": [
+    [
+      "windows-x64-portable.zip",
+      "Version portable (.zip)"
+    ],
+    [
+      "windows-arm64.msi",
+      "Installeur pour ARM (.msi)"
+    ],
+    [
+      "windows-arm64-portable.zip",
+      "Version portable pour ARM (.zip)"
+    ]
+  ],
+  "macos_files": [
+    [
+      "macos-universal.zip",
+      "Application seule (.zip)"
+    ]
+  ],
+  "linux_files": [
+    [
+      "linux-x64.deb",
+      "Debian, Ubuntu (.deb)"
+    ],
+    [
+      "linux-x64.rpm",
+      "Fedora (.rpm)"
+    ],
+    [
+      "linux-x64.flatpak",
+      "Flatpak"
+    ],
+    [
+      "linux-x64.tar.gz",
+      "Archive (.tar.gz)"
+    ]
+  ],
+  "first_windows_title": "Windows affiche un avertissement au premier lancement",
+  "first_windows_text": "Pupitre n'est pas signé avec un certificat payant, donc SmartScreen vous prévient. Cliquez sur « Informations complémentaires », puis sur « Exécuter quand même ». <a href=\"https://www.patreon.com/jerome_jouvie/posts/pupitre-how-to-175537692\">Voir le guide illustré</a>",
+  "first_macos_title": "macOS bloque l'application au premier lancement",
+  "first_macos_text": "Pupitre n'est pas notarisé par Apple. Ouvrez Réglages Système, puis Confidentialité et sécurité, et choisissez « Ouvrir quand même ». Vous pouvez aussi lancer une fois <code>xattr -dr com.apple.quarantine /Applications/Pupitre.app</code> dans un terminal. <a href=\"https://www.patreon.com/jerome_jouvie/posts/how-to-run-on-176178226\">Voir le guide illustré</a>",
+  "all_versions": "Toutes les versions",
+  "footer": "Pupitre, par Jérôme Jouvie",
+  "screenshots_dark": "fr-sombre",
+  "theme_light": "Thème clair",
+  "theme_dark": "Thème sombre",
+  "progress_title": "Repérez vos riffs, suivez vos progrès",
+  "progress_text": "Posez des morceaux et des riffs sur vos partitions, retrouvez vos favoris et voyez ce que vous avez travaillé.",
+  "progress_views": [
+    [
+      "Annotations",
+      "07-pratique-annotations",
+      "Morceaux et riffs posés sur la partition"
+    ],
+    [
+      "Nouveau riff",
+      "26-pratique-riff-creation",
+      "Un riff créé sur les mesures choisies"
+    ],
+    [
+      "Favoris",
+      "10-favoris",
+      "Les favoris"
+    ],
+    [
+      "Historique",
+      "11-historique",
+      "Le temps de pratique jour par jour"
+    ]
+  ],
+  "compose_views": [
+    [
+      "Éditeur",
+      "31-composer-swing-blues",
+      "Édition d'un plan de blues dans Pupitre Plume"
+    ],
+    [
+      "Bends",
+      "29-composer-edition-bend",
+      "La courbe d'un bend"
+    ],
+    [
+      "Batterie",
+      "33-composer-batterie",
+      "Édition d'une piste de batterie"
+    ],
+    [
+      "Brouillons",
+      "30-composer-brouillons",
+      "Les brouillons en cours"
+    ]
+  ],
+  "menu_home": "Haut de la page",
+  "sound_title": "Réglez votre son, de l'instrument à la sortie",
+  "sound_text": "Donnez à chaque piste d'une tablature Guitar Pro son instrument, son ampli et ses effets. La sortie s'applique à tout le morceau.",
+  "sound_views": [
+    [
+      "Instruments suggérés",
+      "46-instruments-suggestions",
+      "Dix guitares suggérées, à installer en un clic",
+      "whole"
+    ],
+    [
+      "Ampli et effets",
+      "43-instruments-ampli-effets",
+      "Un pédalier et un ampli réglés pour une guitare",
+      "whole"
+    ],
+    [
+      "Ajouter un effet",
+      "44-instruments-ajout-effet",
+      "Le menu d'ajout d'un effet, avec sa recherche",
+      "whole"
+    ],
+    [
+      "Sortie",
+      "45-instruments-sortie",
+      "La sortie du morceau : réverbération, niveau et limiteur",
+      "whole"
+    ],
+    [
+      "Vos sons",
+      "42-instruments",
+      "Les instruments, amplis et sorties enregistrés",
+      "whole"
+    ]
+  ],
+  "sound_points": [
+    [
+      "Des instruments à vous",
+      "Prenez un son dans une banque .sf2, ou choisissez parmi 10 guitares suggérées : électriques, nylon et folk."
+    ],
+    [
+      "Un ampli pour chaque style",
+      "Son clair, crunch, lead ou basse : réglez le gain, l'égaliseur et le baffle."
+    ],
+    [
+      "21 effets à enchaîner",
+      "Saturation, compresseur, delay, chorus, phaser, auto-wah, réverbération… Déplacez-les, coupez-les ou ajoutez-en."
+    ],
+    [
+      "Des préréglages pour démarrer",
+      "Partez d'un réglage prêt à jouer, puis enregistrez les vôtres."
+    ],
+    [
+      "Réglez en écoutant",
+      "La tablature tourne en boucle pendant que vous ajustez le son, avec toutes les pistes ou la vôtre seule."
+    ],
+    [
+      "Une sortie pour tout le morceau",
+      "Studio, petite salle ou grande salle : ajoutez de l'espace à l'ensemble des pistes."
+    ]
+  ]
+}

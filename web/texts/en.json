@@ -1,0 +1,442 @@
+{
+  "lang": "en",
+  "root": "../",
+  "images": "../img/en/",
+  "screenshots": "en-light",
+  "url": "https://jerome-jouvie.github.io/pupitre/en/",
+  "other_page": "../index.html",
+  "other_language": "Français",
+  "other_lang": "fr",
+  "description": "Pupitre sorts your Guitar Pro, PDF and image scores and tabs, and shows them full screen to play from. For Linux, Windows and macOS.",
+  "page_title": "Pupitre, scores and tabs to play every day",
+  "nav_download": "Download",
+  "menu_label": "Page sections",
+  "menu": [
+    [
+      "partitions",
+      "Scores"
+    ],
+    [
+      "instruments",
+      "Instruments"
+    ],
+    [
+      "jouer",
+      "Play"
+    ],
+    [
+      "son",
+      "Sound"
+    ],
+    [
+      "affichage",
+      "Display"
+    ],
+    [
+      "progres",
+      "Progress"
+    ],
+    [
+      "composer",
+      "Compose"
+    ],
+    [
+      "musique",
+      "Music"
+    ],
+    [
+      "fichiers",
+      "Your files"
+    ],
+    [
+      "telecharger",
+      "Download"
+    ]
+  ],
+  "support": "Support on Patreon",
+  "tagline": "Your scores and tabs within reach, to play every day",
+  "download_button": "Download Pupitre",
+  "systems": "Linux, Windows and macOS",
+  "version": "Version",
+  "placeholder": "Screenshot coming soon",
+  "zoom_close": "Close",
+  "hero_view": [
+    "23-pratique-tablature-deux-pages",
+    "A Guitar Pro tab playing, on two pages"
+  ],
+  "scores_title": "All your scores in one library",
+  "scores_text": "Pupitre gathers the Guitar Pro, PDF and image files from your folders.",
+  "scores_views": [
+    [
+      "Library",
+      "01-partotheque",
+      "All your scores, sorted and filtered"
+    ],
+    [
+      "Thumbnails",
+      "04-partotheque-grille",
+      "The library as thumbnails"
+    ],
+    [
+      "By artist",
+      "03-partotheque-parcours-artistes",
+      "Browsing by artists and albums"
+    ],
+    [
+      "Search",
+      "05-recherche",
+      "Search across titles, artists, songs and riffs"
+    ],
+    [
+      "Score details",
+      "02-partotheque-details",
+      "The metadata, songs and audio tracks of a score"
+    ],
+    [
+      "Tidying up",
+      "16-rangement",
+      "Tidying the files, with preview and undo"
+    ],
+    [
+      "PDF from pictures",
+      "17-composition",
+      "Composing a PDF score from pictures"
+    ]
+  ],
+  "scores_points": [
+    [
+      "All your formats",
+      "Guitar Pro (.gp, .gpx, .gp5, .gp4, .gp3), PDF and images."
+    ],
+    [
+      "Sorted automatically",
+      "Pupitre finds the artist and title in the file name. Then browse by artist, genre, folder or favourites."
+    ],
+    [
+      "Quick search",
+      "Type a few letters, even with a typo. The score opens at the right page or bar."
+    ]
+  ],
+  "instruments_title": "Guitar, bass, drums, piano",
+  "instruments_text": "Show the track for your instrument, as tablature or standard notation. Piano scores in PDF or as pictures show the same way.",
+  "instruments_views": [
+    [
+      "Guitar tab",
+      "22-pratique-tablature",
+      "A guitar tab, on two pages"
+    ],
+    [
+      "Bass tab",
+      "34-pratique-basse",
+      "A bass tab"
+    ],
+    [
+      "Drum score",
+      "32-pratique-batterie",
+      "A drum score, on a percussion staff"
+    ],
+    [
+      "Piano score (PDF)",
+      "06-pratique",
+      "A piano score in PDF",
+      "full"
+    ],
+    [
+      "Notation mode",
+      "40-pratique-partition-seule",
+      "A Guitar Pro tab shown as standard notation"
+    ]
+  ],
+  "instruments_points": [
+    [
+      "Keep your hands on the instrument",
+      "Turn pages with a pedal, the keyboard or a click."
+    ],
+    [
+      "Mark your riffs",
+      "Mark a passage with two keystrokes and come back to it later."
+    ],
+    [
+      "Follow your progress",
+      "Pupitre times your sessions and keeps the history and statistics."
+    ]
+  ],
+  "rhythm_title": "Practise with a metronome or with the music",
+  "rhythm_text": "Play along with the metronome, the synthesizer or a recording.",
+  "rhythm_views": [
+    [
+      "Metronome",
+      "35-pratique-metronome",
+      "The metronome follows the current bar"
+    ],
+    [
+      "Synthesizer",
+      "27-pratique-mixeur",
+      "The tab played by the synthesizer, with the mixer",
+      "whole"
+    ],
+    [
+      "Audio and backing track",
+      "09-pratique-lecteur-audio",
+      "A recording slowed to 70%, with an A–B loop"
+    ],
+    [
+      "Loop",
+      "25-pratique-tablature-lecture-intervalle",
+      "Playback stays on the chosen bars"
+    ]
+  ],
+  "rhythm_points": [
+    [
+      "Set the speed",
+      "From 25% to 300% for a tab, from 25% to 150% for a recording. The pitch stays the same."
+    ],
+    [
+      "Play with accompaniment",
+      "Attach a full song or a backing track to a score."
+    ],
+    [
+      "Hear the recording in the file",
+      "Some Guitar Pro files carry their own audio track. Pupitre plays it, and the cursor follows the music through repeats and tempo changes."
+    ],
+    [
+      "Repeat a passage",
+      "Select a few bars and they play in a loop."
+    ]
+  ],
+  "modes_title": "Read tablature, notation or both",
+  "modes_text": "In the editor, write the name of every note on the staff while you learn to read, then hide the names when you no longer need them.",
+  "modes_views": [
+    [
+      "Note names",
+      "41-composer-nom-des-notes",
+      "The name of every note is written on the staff",
+      "full"
+    ],
+    [
+      "Tablature",
+      "22-pratique-tablature",
+      "Frets and strings, with the rhythm"
+    ],
+    [
+      "Notation and tablature",
+      "24-pratique-tablature-partition",
+      "Both readings, one above the other"
+    ],
+    [
+      "Notation",
+      "40-pratique-partition-seule",
+      "The staff alone"
+    ]
+  ],
+  "compose_title": "Write your own scores",
+  "compose_text": "Create or edit your Guitar Pro files with Pupitre Plume: tracks, tuning, rhythm, bends, drums. A draft is kept automatically. Your files only change if you save.",
+  "library_title": "All your music in one place",
+  "library_text": "The music library sorts your audio files by artist, album and genre, with their covers. Listen to an album or build a playlist.",
+  "library_views": [
+    [
+      "Music library",
+      "12-audiotheque",
+      "The music library, sorted by artist"
+    ],
+    [
+      "Covers",
+      "14-audiotheque-pochettes",
+      "The cover enlarged on hover"
+    ],
+    [
+      "Playlist",
+      "15-audiotheque-lecture",
+      "The play queue and the player"
+    ],
+    [
+      "Album search",
+      "21-audiotheque-album-edition",
+      "Searching for an album edition on MusicBrainz"
+    ],
+    [
+      "Batch editing",
+      "20-audiotheque-metadonnees-lot",
+      "Editing the metadata of several tracks at once"
+    ]
+  ],
+  "metadata_title": "Find missing metadata and covers",
+  "metadata_text": "Is a title missing, or an album misnamed? Search MusicBrainz by track or by album. Choose the right edition: Pupitre matches its tracks to your files and suggests the title, artist, album and cover. Compare the current and suggested values, then keep the ones you want. Your files only change when you save, and you can undo.",
+  "files_title": "Your files stay on your computer",
+  "files_text": "Pupitre uses the folders you already have. There is nothing to import or upload.",
+  "files_points": [
+    [
+      "No account to create",
+      "Install Pupitre, choose your folder and play."
+    ],
+    [
+      "No telemetry",
+      "Pupitre sends no usage statistics."
+    ]
+  ],
+  "download_title": "Download Pupitre",
+  "download_text": "In English and French, with a light and a dark theme. Pupitre keeps itself up to date.",
+  "windows": "Windows",
+  "windows_arch": "x64 or ARM PC",
+  "windows_button": "Download the installer",
+  "macos": "macOS",
+  "macos_arch": "Intel and Apple Silicon",
+  "macos_button": "Download the .dmg",
+  "linux": "Linux",
+  "linux_arch": "x64",
+  "linux_button": "Download the AppImage",
+  "windows_files": [
+    [
+      "windows-x64-portable.zip",
+      "Portable version (.zip)"
+    ],
+    [
+      "windows-arm64.msi",
+      "Installer for ARM (.msi)"
+    ],
+    [
+      "windows-arm64-portable.zip",
+      "Portable version for ARM (.zip)"
+    ]
+  ],
+  "macos_files": [
+    [
+      "macos-universal.zip",
+      "Application only (.zip)"
+    ]
+  ],
+  "linux_files": [
+    [
+      "linux-x64.deb",
+      "Debian, Ubuntu (.deb)"
+    ],
+    [
+      "linux-x64.rpm",
+      "Fedora (.rpm)"
+    ],
+    [
+      "linux-x64.flatpak",
+      "Flatpak"
+    ],
+    [
+      "linux-x64.tar.gz",
+      "Archive (.tar.gz)"
+    ]
+  ],
+  "first_windows_title": "Windows shows a warning on first launch",
+  "first_windows_text": "Pupitre is not signed with a paid certificate, so SmartScreen warns you. Click “More info”, then “Run anyway”. <a href=\"https://www.patreon.com/jerome_jouvie/posts/pupitre-how-to-175537692\">See the illustrated guide</a>",
+  "first_macos_title": "macOS blocks the app on first launch",
+  "first_macos_text": "Pupitre is not notarised by Apple. Open System Settings, then Privacy &amp; Security, and choose “Open Anyway”. You can also run <code>xattr -dr com.apple.quarantine /Applications/Pupitre.app</code> once in a terminal. <a href=\"https://www.patreon.com/jerome_jouvie/posts/how-to-run-on-176178226\">See the illustrated guide</a>",
+  "all_versions": "All versions",
+  "footer": "Pupitre, by Jérôme Jouvie",
+  "screenshots_dark": "en-dark",
+  "theme_light": "Light theme",
+  "theme_dark": "Dark theme",
+  "progress_title": "Mark your riffs, follow your progress",
+  "progress_text": "Set songs and riffs on your scores, find your favourites again and see what you practised.",
+  "progress_views": [
+    [
+      "Annotations",
+      "07-pratique-annotations",
+      "Songs and riffs set on the score"
+    ],
+    [
+      "New riff",
+      "26-pratique-riff-creation",
+      "A riff created on the selected bars"
+    ],
+    [
+      "Favourites",
+      "10-favoris",
+      "The favourites"
+    ],
+    [
+      "History",
+      "11-historique",
+      "Practice time day by day"
+    ]
+  ],
+  "compose_views": [
+    [
+      "Editor",
+      "31-composer-swing-blues",
+      "Editing a blues lick in Pupitre Plume"
+    ],
+    [
+      "Bends",
+      "29-composer-edition-bend",
+      "The curve of a bend"
+    ],
+    [
+      "Drums",
+      "33-composer-batterie",
+      "Editing a drum track"
+    ],
+    [
+      "Drafts",
+      "30-composer-brouillons",
+      "The drafts in progress"
+    ]
+  ],
+  "menu_home": "Top of the page",
+  "sound_title": "Shape your sound, from instrument to output",
+  "sound_text": "Give each track of a Guitar Pro tab its own instrument, amp and effects. The output applies to the whole song.",
+  "sound_views": [
+    [
+      "Suggested instruments",
+      "46-instruments-suggestions",
+      "Ten suggested guitars, installed in one click",
+      "whole"
+    ],
+    [
+      "Amp and effects",
+      "43-instruments-ampli-effets",
+      "A pedalboard and an amp set up for a guitar",
+      "whole"
+    ],
+    [
+      "Add an effect",
+      "44-instruments-ajout-effet",
+      "The menu that adds an effect, with its search",
+      "whole"
+    ],
+    [
+      "Output",
+      "45-instruments-sortie",
+      "The output of the song: reverb, level and limiter",
+      "whole"
+    ],
+    [
+      "Your sounds",
+      "42-instruments",
+      "The saved instruments, amps and outputs",
+      "whole"
+    ]
+  ],
+  "sound_points": [
+    [
+      "Instruments of your own",
+      "Take a sound from an .sf2 bank, or pick one of 10 suggested guitars: electric, nylon and steel-string."
+    ],
+    [
+      "An amp for every style",
+      "Clean, crunch, lead or bass: set the gain, the equalizer and the cabinet."
+    ],
+    [
+      "21 effects to chain",
+      "Saturation, compressor, delay, chorus, phaser, auto-wah, reverb… Move them, switch them off or add more."
+    ],
+    [
+      "Presets to start from",
+      "Begin with a ready-made setting, then save your own."
+    ],
+    [
+      "Adjust while you listen",
+      "The tab loops while you shape the sound, with every track or yours alone."
+    ],
+    [
+      "One output for the whole song",
+      "Studio, small room or large hall: add space to all the tracks together."
+    ]
+  ]
+}
