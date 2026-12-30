@@ -14,17 +14,17 @@
 <meta property="og:url" content="https://jerome-jouvie.github.io/pupitre/">
 <meta property="og:image" content="https://jerome-jouvie.github.io/pupitre/img/partage-fr.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#3b5bdb" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#465a9c" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#1a1c21" media="(prefers-color-scheme: dark)">
 <script>try{const c=localStorage.getItem('theme');if(c)document.documentElement.dataset.theme=c}catch(e){}</script>
 <link rel="icon" href="icon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="style.css?v=654f613a">
+<link rel="stylesheet" href="style.css?v=6d70b4f6">
 </head>
 <body data-ver="Version">
 <header class="top">
   <div class="wrap">
     <nav>
-      <a class="home" href="#"><img src="icon.svg" alt="" width="34" height="34">Pupitre</a>
+      <span class="home"><img src="icon.svg" alt="" width="34" height="34">Pupitre</span>
       <a class="sec" href="#telecharger">Télécharger</a>
       <button class="theme" type="button" hidden aria-label="Thème sombre" title="Thème sombre" data-light="Thème clair" data-dark="Thème sombre"><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
       <a href="en/index.html" hreflang="en" lang="en" aria-label="English" title="English">EN</a>
@@ -38,15 +38,19 @@
   </div>
 </header>
 <nav class="menu" id="menu" aria-label="Sections de la page"><div class="wrap">
+  <a class="brand" href="#" title="Haut de la page"><img src="icon.svg" alt="" width="28" height="28"><span>Pupitre</span></a>
+  <div class="items">
   <a href="#partitions">Partitions</a>
   <a href="#instruments">Instruments</a>
   <a href="#jouer">Jouer</a>
+  <a href="#son">Son</a>
   <a href="#affichage">Affichage</a>
   <a href="#progres">Progrès</a>
   <a href="#composer">Composer</a>
   <a href="#musique">Musique</a>
   <a href="#fichiers">Vos fichiers</a>
   <a href="#telecharger">Télécharger</a>
+  </div>
 </div></nav>
 <main>
   <section id="partitions"><div class="wrap">
@@ -87,7 +91,26 @@
     <div class="three">
       <div><h3>Réglez la vitesse</h3><p>De 25 % à 300 % pour une tablature, de 25 % à 150 % pour un enregistrement. La hauteur des notes ne change pas.</p></div>
       <div><h3>Jouez accompagné</h3><p>Associez un morceau complet ou un backing track à une partition.</p></div>
+      <div><h3>Écoutez l&#x27;enregistrement du fichier</h3><p>Certains fichiers Guitar Pro contiennent leur piste audio. Pupitre la joue, et le curseur suit la musique, reprises et changements de tempo compris.</p></div>
       <div><h3>Répétez un passage</h3><p>Sélectionnez quelques mesures, elles tournent en boucle.</p></div>
+    </div>
+  </div></section>
+  <section id="son"><div class="wrap">
+    <h2>Réglez votre son, de l&#x27;instrument à la sortie</h2><p class="lead">Donnez à chaque piste d&#x27;une tablature Guitar Pro son instrument, son ampli et ses effets. La sortie s&#x27;applique à tout le morceau.</p>
+    <div class="series" tabindex="0" role="group" aria-label="Réglez votre son, de l&#x27;instrument à la sortie">
+      <figure class="whole" style="--p:38% 0"><h3>Instruments suggérés</h3><a href="img/fr/light/46-instruments-suggestions.webp"><img class="light" src="img/fr/light/46-instruments-suggestions.webp" width="1400" height="875" alt="Dix guitares suggérées, à installer en un clic" loading="lazy"><img class="dark" src="img/fr/dark/46-instruments-suggestions.webp" width="1400" height="875" alt="Dix guitares suggérées, à installer en un clic" loading="lazy"></a></figure>
+      <figure class="whole" style="--p:38% 0"><h3>Ampli et effets</h3><a href="img/fr/light/43-instruments-ampli-effets.webp"><img class="light" src="img/fr/light/43-instruments-ampli-effets.webp" width="1400" height="875" alt="Un pédalier et un ampli réglés pour une guitare" loading="lazy"><img class="dark" src="img/fr/dark/43-instruments-ampli-effets.webp" width="1400" height="875" alt="Un pédalier et un ampli réglés pour une guitare" loading="lazy"></a></figure>
+      <figure class="whole" style="--p:38% 0"><h3>Ajouter un effet</h3><a href="img/fr/light/44-instruments-ajout-effet.webp"><img class="light" src="img/fr/light/44-instruments-ajout-effet.webp" width="1400" height="875" alt="Le menu d&#x27;ajout d&#x27;un effet, avec sa recherche" loading="lazy"><img class="dark" src="img/fr/dark/44-instruments-ajout-effet.webp" width="1400" height="875" alt="Le menu d&#x27;ajout d&#x27;un effet, avec sa recherche" loading="lazy"></a></figure>
+      <figure class="whole" style="--p:38% 0"><h3>Sortie</h3><a href="img/fr/light/45-instruments-sortie.webp"><img class="light" src="img/fr/light/45-instruments-sortie.webp" width="1400" height="875" alt="La sortie du morceau : réverbération, niveau et limiteur" loading="lazy"><img class="dark" src="img/fr/dark/45-instruments-sortie.webp" width="1400" height="875" alt="La sortie du morceau : réverbération, niveau et limiteur" loading="lazy"></a></figure>
+      <figure class="whole" style="--p:38% 0"><h3>Vos sons</h3><a href="img/fr/light/42-instruments.webp"><img class="light" src="img/fr/light/42-instruments.webp" width="1400" height="875" alt="Les instruments, amplis et sorties enregistrés" loading="lazy"><img class="dark" src="img/fr/dark/42-instruments.webp" width="1400" height="875" alt="Les instruments, amplis et sorties enregistrés" loading="lazy"></a></figure>
+    </div>
+    <div class="three">
+      <div><h3>Des instruments à vous</h3><p>Prenez un son dans une banque .sf2, ou choisissez parmi 10 guitares suggérées : électriques, nylon et folk.</p></div>
+      <div><h3>Un ampli pour chaque style</h3><p>Son clair, crunch, lead ou basse : réglez le gain, l&#x27;égaliseur et le baffle.</p></div>
+      <div><h3>21 effets à enchaîner</h3><p>Saturation, compresseur, delay, chorus, phaser, auto-wah, réverbération… Déplacez-les, coupez-les ou ajoutez-en.</p></div>
+      <div><h3>Des préréglages pour démarrer</h3><p>Partez d&#x27;un réglage prêt à jouer, puis enregistrez les vôtres.</p></div>
+      <div><h3>Réglez en écoutant</h3><p>La tablature tourne en boucle pendant que vous ajustez le son, avec toutes les pistes ou la vôtre seule.</p></div>
+      <div><h3>Une sortie pour tout le morceau</h3><p>Studio, petite salle ou grande salle : ajoutez de l&#x27;espace à l&#x27;ensemble des pistes.</p></div>
     </div>
   </div></section>
   <section id="affichage"><div class="wrap">
@@ -166,6 +189,6 @@
   <div class="pan"><img alt=""></div>
   <button class="btn" type="button">Fermer</button>
 </dialog>
-<script src="site.js?v=ee9fea80"></script>
+<script src="site.js?v=96eda637"></script>
 </body>
 </html>

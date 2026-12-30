@@ -2,13 +2,13 @@
 @font-face{font-family:"Old Standard TT";src:url(fonts/old-standard-tt-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
 @font-face{font-family:"Old Standard TT";src:url(fonts/old-standard-tt-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:swap}
 @font-face{font-family:"Ubuntu Sans";src:url(fonts/ubuntu-sans-latin-wght-normal.woff2) format("woff2");font-weight:100 800;font-display:swap}
-:root{color-scheme:light;--blue:#3b5bdb;--deep:#1c2f86;--ink:#161b33;--soft:#4d5472;--line:#ccd2e6;--loop:#ffd977;--paper:#fff;
-  --on-blue:#fff;--band:#3b5bdb;--foot:#1c2f86;--own:#ffd977;--own-ink:#161b33;--own-soft:#3d3620}
+:root{color-scheme:light;--blue:#41549a;--deep:#2c3a70;--ink:#161b33;--soft:#4d5472;--line:#ccd2e6;--loop:#ffd977;--paper:#fff;
+  --on-blue:#fff;--band:#465a9c;--foot:#2c3a70;--zoom:#232a42;--own:#ffd977;--own-ink:#161b33;--own-soft:#3d3620}
 /* Dark theme: the application's own colours. Follows the system, unless the button chose. */
 @media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--blue:#7a96ff;--deep:#a9bcff;--ink:#e8eaee;--soft:#9aa1ad;--line:#343841;--paper:#121316;
-  --on-blue:#0b1020;--band:#1a1c21;--foot:#1a1c21;--own:#25282f;--own-ink:#e8eaee;--own-soft:#b4bac5}}
+  --on-blue:#0b1020;--band:#1a1c21;--foot:#1a1c21;--zoom:#0b0c0e;--own:#25282f;--own-ink:#e8eaee;--own-soft:#b4bac5}}
 :root[data-theme=dark]{color-scheme:dark;--blue:#7a96ff;--deep:#a9bcff;--ink:#e8eaee;--soft:#9aa1ad;--line:#343841;--paper:#121316;
-  --on-blue:#0b1020;--band:#1a1c21;--foot:#1a1c21;--own:#25282f;--own-ink:#e8eaee;--own-soft:#b4bac5}
+  --on-blue:#0b1020;--band:#1a1c21;--foot:#1a1c21;--zoom:#0b0c0e;--own:#25282f;--own-ink:#e8eaee;--own-soft:#b4bac5}
 /* One screenshot per theme */
 img.dark{display:none}
 @media(prefers-color-scheme:dark){:root:not([data-theme=light]) img.light{display:none}:root:not([data-theme=light]) img.dark{display:block}}
@@ -33,7 +33,7 @@ main :focus-visible{outline-color:var(--blue)}
 /* First page: the title and the app */
 .top{background:var(--band);color:#fff}
 .top a{color:#fff}
-.top .btn{background:#fff;color:#1c2f86}
+.top .btn{background:#fff;color:#2c3a70}
 .top .btn:hover{background:var(--loop)}
 .top .theme{display:inline-grid;place-items:center;width:44px;height:44px;padding:0;border:1px solid #ffffff66;border-radius:6px;background:none;color:#fff;cursor:pointer}
 .top .theme[hidden]{display:none}
@@ -44,7 +44,7 @@ main :focus-visible{outline-color:var(--blue)}
 :root[data-theme=dark] .theme .sun{display:block}
 .top .theme:hover{background:#ffffff1f}
 .top nav{display:flex;align-items:center;gap:6px 26px;padding:16px 0;flex-wrap:wrap}
-.top nav a{text-decoration:none;min-height:44px;min-width:44px;justify-content:center;display:inline-flex;align-items:center}
+.top nav a,.top nav .home{text-decoration:none;min-height:44px;min-width:44px;justify-content:center;display:inline-flex;align-items:center}
 .top nav a:hover{text-decoration:underline}
 .top nav .home{gap:10px;font-weight:700;margin-right:auto}
 .top nav .home img{width:34px;border-radius:8px;outline:1px solid #ffffff66}
@@ -57,10 +57,16 @@ main :focus-visible{outline-color:var(--blue)}
 
 /* Section menu: stays at the top once the first page has scrolled away */
 .menu{position:sticky;top:0;z-index:5;background:var(--paper);border-bottom:1px solid var(--line)}
-.menu .wrap{position:relative;display:flex;justify-content:space-between;gap:4px 24px;overflow-x:auto;scrollbar-width:none}
-.menu .wrap::-webkit-scrollbar{display:none}
-.menu a{flex:none;display:flex;align-items:center;min-height:52px;border-bottom:3px solid transparent;padding-top:3px;color:var(--soft);text-decoration:none}
-.menu a:hover{color:var(--ink)}
+.menu .wrap{display:flex}
+.menu .items{position:relative;flex:1;display:flex;justify-content:space-between;gap:4px 24px;overflow-x:auto;scrollbar-width:none}
+.menu .items::-webkit-scrollbar{display:none}
+/* The icon and the name, once the bar is at the top: a click goes back to the first page */
+.menu .brand{flex:none;display:flex;align-items:center;gap:9px;max-width:0;overflow:hidden;visibility:hidden;opacity:0;color:var(--ink);font-weight:700;text-decoration:none;transition:max-width .25s,opacity .25s,margin .25s,visibility .25s}
+.menu.stuck .brand{max-width:140px;margin-right:32px;visibility:visible;opacity:1}
+.menu .brand img{width:28px;border-radius:7px}
+.menu .brand:hover{color:var(--blue)}
+.menu .items a{flex:none;display:flex;align-items:center;min-height:52px;border-bottom:3px solid transparent;padding-top:3px;color:var(--soft);text-decoration:none}
+.menu .items a:hover{color:var(--ink)}
 .menu a[aria-current]{color:var(--blue);border-color:var(--blue)}
 .menu a:focus-visible{outline-color:var(--blue);outline-offset:-3px}
 section{scroll-margin-top:52px}
@@ -113,11 +119,11 @@ figure a{display:block;border:1px solid var(--line)}
 
 /* Enlarged screenshot */
 figure a,.hero a{cursor:zoom-in}
-#zoom{width:100vw;max-width:none;height:100vh;height:100dvh;max-height:none;margin:0;border:0;padding:16px;background:#0d1433;color:#fff}
+#zoom{width:100vw;max-width:none;height:100vh;height:100dvh;max-height:none;margin:0;border:0;padding:16px;background:var(--zoom);color:#fff}
 #zoom[open]{display:grid;grid-template:minmax(0,1fr) auto/minmax(0,1fr) auto;gap:14px 20px;align-items:center}
 #zoom .pan{grid-column:1/-1;height:100%;display:grid;grid-template-rows:minmax(0,1fr);place-items:center;overflow:auto;cursor:zoom-out}
 #zoom img{width:auto;max-width:100%;max-height:100%}
-#zoom .btn{grid-column:2;background:#fff;color:#1c2f86}
+#zoom .btn{grid-column:2;background:#fff;color:#2c3a70}
 #zoom .btn:hover{background:var(--loop)}
 
 /* Download */
@@ -137,9 +143,12 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 32px;align-items:center}
 footer a{color:#fff;min-height:44px;display:inline-flex;align-items:center}
 footer span{margin-right:auto}
 
-@media(min-width:821px){.own .three{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* Four points: two rows of two */
+@media(min-width:821px){.three:has(>:nth-child(4):last-child){grid-template-columns:repeat(2,minmax(0,1fr))}.own .three{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:820px){
   .menu .wrap{width:100%;padding-inline:20px}
+  .menu .brand span{display:none}
+  .menu.stuck .brand{margin-right:18px}
   .side,.side.flip,.three,.os{grid-template-columns:minmax(0,1fr)}
   .side.flip figure{order:0}
   /* On a phone, show the useful part of the capture; a tap opens it whole */
@@ -153,6 +162,6 @@ footer span{margin-right:auto}
   .score img{width:185%;margin:-26.4% 0 0 -25.8%}
   .screen img{width:185%;margin:-6.6% 0 0 -25.8%}
 }
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.series{transition:none}.names button[aria-current]::after{animation:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.series,.menu .brand{transition:none}.names button[aria-current]::after{animation:none}}
 
 .side h2{font-size:clamp(32px,3.4vw,46px)}

@@ -1,11 +1,12 @@
 // Pupitre: the section menu, the screenshots that loop, the version and the download links, read from the latest release.
 {
   // ---- Section menu: marks the section being read ----
-  const bar = document.querySelector('#menu .wrap');
+  const menu = document.querySelector('#menu'), bar = menu.querySelector('.items');
   const items = [...bar.querySelectorAll('a')].map((a) => [a, document.querySelector(a.hash)]);
   let current = null, waiting = false;
   function mark() {
     waiting = false;
+    menu.classList.toggle('stuck', menu.getBoundingClientRect().top <= 0);
     const line = innerHeight * 0.35, page = document.documentElement;
     let now = null;
     for (const [a, section] of items) if (section.getBoundingClientRect().top <= line) now = a;

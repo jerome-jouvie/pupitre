@@ -25,6 +25,10 @@
       "Jouer"
     ],
     [
+      "son",
+      "Son"
+    ],
+    [
       "affichage",
       "Affichage"
     ],
@@ -190,6 +194,10 @@
     [
       "Jouez accompagné",
       "Associez un morceau complet ou un backing track à une partition."
+    ],
+    [
+      "Écoutez l'enregistrement du fichier",
+      "Certains fichiers Guitar Pro contiennent leur piste audio. Pupitre la joue, et le curseur suit la musique, reprises et changements de tempo compris."
     ],
     [
       "Répétez un passage",
@@ -368,6 +376,67 @@
       "Brouillons",
       "30-composer-brouillons",
       "Les brouillons en cours"
+    ]
+  ],
+  "menu_home": "Haut de la page",
+  "sound_title": "Réglez votre son, de l'instrument à la sortie",
+  "sound_text": "Donnez à chaque piste d'une tablature Guitar Pro son instrument, son ampli et ses effets. La sortie s'applique à tout le morceau.",
+  "sound_views": [
+    [
+      "Instruments suggérés",
+      "46-instruments-suggestions",
+      "Dix guitares suggérées, à installer en un clic",
+      "whole"
+    ],
+    [
+      "Ampli et effets",
+      "43-instruments-ampli-effets",
+      "Un pédalier et un ampli réglés pour une guitare",
+      "whole"
+    ],
+    [
+      "Ajouter un effet",
+      "44-instruments-ajout-effet",
+      "Le menu d'ajout d'un effet, avec sa recherche",
+      "whole"
+    ],
+    [
+      "Sortie",
+      "45-instruments-sortie",
+      "La sortie du morceau : réverbération, niveau et limiteur",
+      "whole"
+    ],
+    [
+      "Vos sons",
+      "42-instruments",
+      "Les instruments, amplis et sorties enregistrés",
+      "whole"
+    ]
+  ],
+  "sound_points": [
+    [
+      "Des instruments à vous",
+      "Prenez un son dans une banque .sf2, ou choisissez parmi 10 guitares suggérées : électriques, nylon et folk."
+    ],
+    [
+      "Un ampli pour chaque style",
+      "Son clair, crunch, lead ou basse : réglez le gain, l'égaliseur et le baffle."
+    ],
+    [
+      "21 effets à enchaîner",
+      "Saturation, compresseur, delay, chorus, phaser, auto-wah, réverbération… Déplacez-les, coupez-les ou ajoutez-en."
+    ],
+    [
+      "Des préréglages pour démarrer",
+      "Partez d'un réglage prêt à jouer, puis enregistrez les vôtres."
+    ],
+    [
+      "Réglez en écoutant",
+      "La tablature tourne en boucle pendant que vous ajustez le son, avec toutes les pistes ou la vôtre seule."
+    ],
+    [
+      "Une sortie pour tout le morceau",
+      "Studio, petite salle ou grande salle : ajoutez de l'espace à l'ensemble des pistes."
     ]
   ]
 }
