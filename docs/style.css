@@ -1,0 +1,167 @@
+/* Pupitre: styles shared by the French and English pages */
+@font-face{font-family:"Old Standard TT";src:url(fonts/old-standard-tt-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Old Standard TT";src:url(fonts/old-standard-tt-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:"Ubuntu Sans";src:url(fonts/ubuntu-sans-latin-wght-normal.woff2) format("woff2");font-weight:100 800;font-display:swap}
+:root{color-scheme:light;--blue:#41549a;--deep:#2c3a70;--ink:#161b33;--soft:#4d5472;--line:#ccd2e6;--loop:#ffd977;--paper:#fff;
+  --on-blue:#fff;--band:#465a9c;--foot:#2c3a70;--zoom:#232a42;--own:#ffd977;--own-ink:#161b33;--own-soft:#3d3620}
+/* Dark theme: the application's own colours. Follows the system, unless the button chose. */
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--blue:#7a96ff;--deep:#a9bcff;--ink:#e8eaee;--soft:#9aa1ad;--line:#343841;--paper:#121316;
+  --on-blue:#0b1020;--band:#1a1c21;--foot:#1a1c21;--zoom:#0b0c0e;--own:#25282f;--own-ink:#e8eaee;--own-soft:#b4bac5}}
+:root[data-theme=dark]{color-scheme:dark;--blue:#7a96ff;--deep:#a9bcff;--ink:#e8eaee;--soft:#9aa1ad;--line:#343841;--paper:#121316;
+  --on-blue:#0b1020;--band:#1a1c21;--foot:#1a1c21;--zoom:#0b0c0e;--own:#25282f;--own-ink:#e8eaee;--own-soft:#b4bac5}
+/* One screenshot per theme */
+img.dark{display:none}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) img.light{display:none}:root:not([data-theme=light]) img.dark{display:block}}
+:root[data-theme=dark] img.light{display:none}
+:root[data-theme=dark] img.dark{display:block}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 "Ubuntu Sans",Ubuntu,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Old Standard TT","Times New Roman",serif;font-weight:400;line-height:1.08;margin:0;text-wrap:balance}
+h2{font-size:clamp(32px,4.6vw,54px)}
+h3{font-size:18px;line-height:1.35;margin:0 0 6px}
+p{margin:0;max-width:62ch}
+a{color:var(--blue);text-underline-offset:3px}
+img{display:block;width:100%;height:auto}
+code{font-size:.88em;overflow-wrap:anywhere}
+:focus-visible{outline:3px solid var(--loop);outline-offset:3px}
+main :focus-visible{outline-color:var(--blue)}
+.wrap{width:min(1240px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 22px;border-radius:6px;font:600 17px/1.2 "Ubuntu Sans",sans-serif;text-decoration:none;border:0;cursor:pointer;background:var(--blue);color:var(--on-blue)}
+.btn:hover{background:var(--deep)}
+
+/* First page: the title and the app */
+.top{background:var(--band);color:#fff}
+.top a{color:#fff}
+.top .btn{background:#fff;color:#2c3a70}
+.top .btn:hover{background:var(--loop)}
+.top .theme{display:inline-grid;place-items:center;width:44px;height:44px;padding:0;border:1px solid #ffffff66;border-radius:6px;background:none;color:#fff;cursor:pointer}
+.top .theme[hidden]{display:none}
+.theme svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.theme .sun{display:none}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .theme .moon{display:none}:root:not([data-theme=light]) .theme .sun{display:block}}
+:root[data-theme=dark] .theme .moon{display:none}
+:root[data-theme=dark] .theme .sun{display:block}
+.top .theme:hover{background:#ffffff1f}
+.top nav{display:flex;align-items:center;gap:6px 26px;padding:16px 0;flex-wrap:wrap}
+.top nav a,.top nav .home{text-decoration:none;min-height:44px;min-width:44px;justify-content:center;display:inline-flex;align-items:center}
+.top nav a:hover{text-decoration:underline}
+.top nav .home{gap:10px;font-weight:700;margin-right:auto}
+.top nav .home img{width:34px;border-radius:8px;outline:1px solid #ffffff66}
+.title{text-align:center;padding:clamp(20px,3vh,40px) 0 clamp(32px,5vh,52px)}
+.title h1{font-size:clamp(68px,10vw,136px);line-height:.95}
+.title p{margin:18px auto 0;font-size:clamp(19px,2vw,24px);line-height:1.4;max-width:34ch;text-wrap:balance}
+.title .go{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:center;align-items:center;margin-top:28px}
+.hero a,.hero .soon{border:0}
+.hero img{border-radius:10px 10px 0 0}
+
+/* Section menu: stays at the top once the first page has scrolled away */
+.menu{position:sticky;top:0;z-index:5;background:var(--paper);border-bottom:1px solid var(--line)}
+.menu .wrap{display:flex}
+.menu .items{position:relative;flex:1;display:flex;justify-content:space-between;gap:4px 24px;overflow-x:auto;scrollbar-width:none}
+.menu .items::-webkit-scrollbar{display:none}
+/* The icon and the name, once the bar is at the top: a click goes back to the first page */
+.menu .brand{flex:none;display:flex;align-items:center;gap:9px;max-width:0;overflow:hidden;visibility:hidden;opacity:0;color:var(--ink);font-weight:700;text-decoration:none;transition:max-width .25s,opacity .25s,margin .25s,visibility .25s}
+.menu.stuck .brand{max-width:140px;margin-right:32px;visibility:visible;opacity:1}
+.menu .brand img{width:28px;border-radius:7px}
+.menu .brand:hover{color:var(--blue)}
+.menu .items a{flex:none;display:flex;align-items:center;min-height:52px;border-bottom:3px solid transparent;padding-top:3px;color:var(--soft);text-decoration:none}
+.menu .items a:hover{color:var(--ink)}
+.menu a[aria-current]{color:var(--blue);border-color:var(--blue)}
+.menu a:focus-visible{outline-color:var(--blue);outline-offset:-3px}
+section{scroll-margin-top:52px}
+
+/* Body */
+section{padding-block:clamp(64px,9vw,128px)}
+section+section{border-top:1px solid var(--line)}
+.lead{margin-top:18px;font-size:19px;color:var(--soft)}
+figure{margin:0}
+figure a{display:block;border:1px solid var(--line)}
+.side{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(28px,5vw,80px);align-items:center}
+.side.flip{grid-template-columns:minmax(0,8fr) minmax(0,4fr)}
+.side.flip figure{order:-1}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 48px;margin-top:36px}
+.three p{color:var(--soft)}
+.soon{display:grid;place-items:center;aspect-ratio:1400/875;border:2px dashed #9aa6d6;background:transparent;color:var(--deep);font-size:18px;font-weight:600}
+/* One series of screenshots per section: a strip that slides, advanced by site.js */
+.series{position:relative;display:flex;gap:16px;margin-top:36px;overflow-x:auto;scroll-snap-type:x mandatory;transition:opacity .25s}
+.series figure{position:relative;flex:0 0 100%;scroll-snap-align:start}
+.series h3{margin-bottom:12px}
+.series a{overflow:hidden}
+.series.fade{opacity:0}
+.series.js{margin-top:18px;scrollbar-width:none}
+.series.js::-webkit-scrollbar{display:none}
+.series.js h3{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+/* full: the whole window; score: only the music; screen: the toolbar too, without the side menu */
+.full a,.full .soon{aspect-ratio:1.75}
+.full img{height:100%;object-fit:cover;object-position:0 0}
+.score a,.score .soon{aspect-ratio:2.1}
+.score img{width:116.2%;max-width:none;margin:-16.7% 0 0 -16.2%}
+.screen a,.screen .soon{aspect-ratio:1.8}
+.screen img{width:116.2%;max-width:none;margin:-4.3% 0 0 -16.2%}
+/* whole: the window, uncut */
+.series .whole a,.series .whole .soon{aspect-ratio:1.6}
+/* Names of the screenshots; the line under the current one fills up until the next */
+.names{display:flex;flex-wrap:wrap;gap:0 28px;margin-top:28px}
+.names button{position:relative;min-height:44px;padding:8px 0;border:0;background:none;color:var(--soft);font:600 17px "Ubuntu Sans",sans-serif;cursor:pointer}
+.names button:hover{color:var(--ink)}
+.names button[aria-current]{color:var(--blue)}
+.names button[aria-current]::before,.names button[aria-current]::after{content:"";position:absolute;left:0;bottom:2px;width:100%;height:3px;background:var(--line)}
+.names button[aria-current]::after{background:var(--blue);transform-origin:left;animation:fill 5s linear paused forwards}
+.names.run button[aria-current]::after{animation-play-state:running}
+@keyframes fill{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.more h3{font-size:22px}
+.more p{color:var(--soft);max-width:75ch}
+.series+.three,.series+.more{margin-top:40px;padding-top:32px;border-top:1px solid var(--line)}
+.own{background:var(--own);color:var(--own-ink);border:0!important}
+.own+section{border-top:0}
+.own .lead,.own .three p{color:var(--own-soft)}
+
+/* Enlarged screenshot */
+figure a,.hero a{cursor:zoom-in}
+#zoom{width:100vw;max-width:none;height:100vh;height:100dvh;max-height:none;margin:0;border:0;padding:16px;background:var(--zoom);color:#fff}
+#zoom[open]{display:grid;grid-template:minmax(0,1fr) auto/minmax(0,1fr) auto;gap:14px 20px;align-items:center}
+#zoom .pan{grid-column:1/-1;height:100%;display:grid;grid-template-rows:minmax(0,1fr);place-items:center;overflow:auto;cursor:zoom-out}
+#zoom img{width:auto;max-width:100%;max-height:100%}
+#zoom .btn{grid-column:2;background:#fff;color:#2c3a70}
+#zoom .btn:hover{background:var(--loop)}
+
+/* Download */
+.os{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px 56px;margin-top:44px}
+.os>div{display:flex;flex-direction:column;align-items:flex-start}
+.os h3{font:400 32px/1.1 "Old Standard TT",serif;margin-bottom:4px}
+.os p{color:var(--soft);margin-bottom:18px}
+.os ul{list-style:none;margin:14px 0 0;padding:0;width:100%}
+.os li a{display:flex;align-items:center;min-height:44px;border-top:1px solid var(--line)}
+.os li:first-child a{border:0}
+.first{margin-top:56px;border-top:1px solid var(--line)}
+details{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;padding:16px 0;font-weight:600;font-size:18px}
+details p{padding:0 0 20px;color:var(--soft)}
+footer{background:var(--foot);color:#fff;padding:40px 0}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 32px;align-items:center}
+footer a{color:#fff;min-height:44px;display:inline-flex;align-items:center}
+footer span{margin-right:auto}
+
+/* Four points: two rows of two */
+@media(min-width:821px){.three:has(>:nth-child(4):last-child){grid-template-columns:repeat(2,minmax(0,1fr))}.own .three{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:820px){
+  .menu .wrap{width:100%;padding-inline:20px}
+  .menu .brand span{display:none}
+  .menu.stuck .brand{margin-right:18px}
+  .side,.side.flip,.three,.os{grid-template-columns:minmax(0,1fr)}
+  .side.flip figure{order:0}
+  /* On a phone, show the useful part of the capture; a tap opens it whole */
+  .side img,.hero img{aspect-ratio:1/1;object-fit:cover;object-position:var(--p,60% 0)}
+  .names{gap:0 22px}
+  /* Upright phone: full height, wider than the screen, moved with a finger */
+  #zoom .pan{place-items:center start;overscroll-behavior:contain}
+  #zoom img{height:100%;max-width:none}
+  .series a,.series .soon{aspect-ratio:1.15}
+  .full img{object-position:var(--p)}
+  .score img{width:185%;margin:-26.4% 0 0 -25.8%}
+  .screen img{width:185%;margin:-6.6% 0 0 -25.8%}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.series,.menu .brand{transition:none}.names button[aria-current]::after{animation:none}}
+
+.side h2{font-size:clamp(32px,3.4vw,46px)}
